@@ -1,0 +1,8 @@
+{
+  "name": "BloodHero",
+  "description": "Blood donation registration, scheduling, SOS alerts visual tracking, and directory of blood banks and blood requests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
